@@ -1,0 +1,2 @@
+google-generativeai
+MODEL_NAME = "models/gemini-2.5-flash-preview-09-2025"
